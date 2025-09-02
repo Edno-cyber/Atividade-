@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dia Ideal</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #4a90e2;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px;
+            margin: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0px 2px 6px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            color: #333;
+        }
+
+        p {
+            color: #555;
+        }
+
+        em {
+            color: #4a90e2;
+            font-weight: bold;
+        }
+
+        strong {
+            color: #d35400;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Dia Ideal</h1>
+    </header>
+
+    <section>
+        <h2>Manhã</h2>
+        <p>De manhã, gosto de acordar cedo e tomar um <strong>café reforçado</strong> para começar o dia com energia.</p>
+        <p>Também aproveito esse horário para fazer uma caminhada leve e sentir a <em>tranquilidade</em> do início do dia.</p>
+    </section>
+
+    <section>
+        <h2>Tarde</h2>
+        <p>Na parte da tarde, costumo me dedicar a estudar ou trabalhar em projetos que me deixam <strong>motivado</strong>.</p>
+        <p>Se possível, gosto de reservar um tempo para praticar um hobby, o que torna o dia ainda mais <em>produtivo</em>.</p>
+    </section>
+
+    <section>
+        <h2>Noite</h2>
+        <p>À noite, gosto de relaxar com minha família, assistir um bom filme ou ouvir <strong>música</strong>.</p>
+        <p>Antes de dormir, sempre procuro refletir sobre o dia e me preparar para o próximo, criando uma sensação de <em>paz</em>.</p>
+    </section>
+</body>
+</html>
